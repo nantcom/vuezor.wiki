@@ -1,4 +1,3 @@
-# Getting Started
 1) Install ````NC-Blazor.Vuezor```` NuGet package using method of your choice
 2) In your ````_Imports.razor````, add
 
