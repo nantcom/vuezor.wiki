@@ -47,3 +47,6 @@ public class MyData : VueVM
 </VueApp>
 ````
 5) Run. Vue Library is added for you automatically at run-time in the page that use VueApp component!
+
+# Ready for more ?
+Read how to use [3rd Party Vue Components](https://github.com/nantcom/vuezor/wiki/Using-3rd-Party-Vue-Component)
